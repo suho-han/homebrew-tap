@@ -5,20 +5,20 @@ class Oct < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/suho-han/one-click-ai-tools/releases/download/v0.1.11/one-click-ai-tools_darwin_arm64.tar.gz"
-      sha256 "2d738e3dd73ce62191478de8e7bec4f3ed9632c9cc44a7b6d75f290921658e91"
+      url "https://github.com/suho-han/one-click-ai-tools/releases/download/v0.1.12/one-click-ai-tools_darwin_arm64.tar.gz"
+      sha256 "8332a4ce30fbc5a89737f7dcab7669cbeaae8492822a6e089c8f563dc5c78cf1"
     else
-      url "https://github.com/suho-han/one-click-ai-tools/releases/download/v0.1.11/one-click-ai-tools_darwin_amd64.tar.gz"
-      sha256 "9baee2ea1ff4191b5a25bde1cab50ae0e7a61e3248af7092d3ec037fa9a1ffc5"
+      url "https://github.com/suho-han/one-click-ai-tools/releases/download/v0.1.12/one-click-ai-tools_darwin_amd64.tar.gz"
+      sha256 "38aa71d84e6b8f805f60798512a48e5ffbeac3121cbf42f52f9f64bcd656f063"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/suho-han/one-click-ai-tools/releases/download/v0.1.11/one-click-ai-tools_linux_arm64.tar.gz"
-      sha256 "039c66846b2a374992254616718179775eaf681746f7c0c35b01704f11d6face"
+      url "https://github.com/suho-han/one-click-ai-tools/releases/download/v0.1.12/one-click-ai-tools_linux_arm64.tar.gz"
+      sha256 "d3c7764406693ba0e9ccd906c9d4f921a011ec911270205bc69d1f579f46d095"
     else
-      url "https://github.com/suho-han/one-click-ai-tools/releases/download/v0.1.11/one-click-ai-tools_linux_amd64.tar.gz"
-      sha256 "c8a6eadfa0eda18d742fe2d18deb3a95955181a8777e0b8fc32b0ad0b4a5f38e"
+      url "https://github.com/suho-han/one-click-ai-tools/releases/download/v0.1.12/one-click-ai-tools_linux_amd64.tar.gz"
+      sha256 "98648aee1daa72391a8cb39e0969a7f6ae290f12d851e3bda2d942d51cdf6e6e"
     end
   end
 
